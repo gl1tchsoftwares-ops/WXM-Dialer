@@ -1,4 +1,4 @@
-# WXM-Dialer# WXM Dialer
+# WXM Dialer
 
 A Windows 10 Mobile-style dialer for Android — the companion phone app to [WXM Launcher](https://github.com/gl1tchsoftwares-ops/wxm-launcher), recreated from the Lumia 950 XL.
 
